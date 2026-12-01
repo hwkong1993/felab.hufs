@@ -164,8 +164,8 @@
     }
   ],
   "ongoing": [
-    "Univariate time-series anomaly detection (Sahong Park)",
-    "Multivariate time-series anomaly detection (Sahong Park)",
+    "Time-series anomaly detection (Sahong Park)",
+    "Portfolio optimization (Sahong Park)",
     "Property valuation across heterogeneous urban markets",
     "Aqueous solubility prediction with multimodal molecular representations (Hyunmo Goo)",
     "Understanding and controlling investment biases in large language models (Sahong Park, Gakyung Kwon, Jongmin Lee)",
