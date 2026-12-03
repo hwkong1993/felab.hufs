@@ -497,14 +497,13 @@ ${data.projects.map(p => `\t\t\t<dt>${p.title} <span>${p.sponsor}${p.period ? ',
 
 function pagePublications(data) {
   const s = data.site;
-  // Papers under review appear only on their authors' member pages.
-  const pubs = data.publications.filter(p => p.type !== 'thesis' && p.type !== 'under review');
+  const pubs = data.publications.filter(p => p.type !== 'thesis');
   const theses = data.publications.filter(p => p.type === 'thesis');
   const years = [...new Set(pubs.map(p => p.year))].sort((a, b) => b - a);
   const cites = data.citations;
   const total = data.publications.reduce((n, p) => n + ((citeCount(p, cites) || {}).count || 0), 0);
   let h = head(s, 'Publications', {
-    desc: `Publications of the ${stripTags(s.title)}, published in ${[...new Set(pubs.map(p => stripTags(p.venue)))].slice(0, 4).join(', ')}.`,
+    desc: `Publications of the ${stripTags(s.title)}, published in ${[...new Set(pubs.filter(p => p.type !== 'under review').map(p => stripTags(p.venue)))].slice(0, 4).join(', ')}.`,
     path: 'publications.html',
   });
   h += `
