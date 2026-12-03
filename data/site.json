@@ -231,7 +231,12 @@
       "selected": false,
       "venue": "Under review",
       "note": "",
-      "links": []
+      "links": [
+        {
+          "label": "code",
+          "url": "https://doi.org/10.5281/zenodo.24753255"
+        }
+      ]
     },
     {
       "authors": "Sahong Park, Hyeongwoo Kong†",
