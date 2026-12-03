@@ -224,6 +224,16 @@
   ],
   "publications": [
     {
+      "authors": "Sahong Park, Hyeongwoo Kong†, Woo Chang Kim†",
+      "title": "A Band-Aid for Correlation Peaks in Portfolio Optimization: Gerber Statistics as an Implicit Heteroskedasticity Correction",
+      "year": 2026,
+      "type": "under review",
+      "selected": false,
+      "venue": "Under review",
+      "note": "",
+      "links": []
+    },
+    {
       "authors": "Sahong Park, Hyeongwoo Kong†",
       "title": "A Lightweight Detector Ensemble for Univariate Time-Series Anomaly Detection",
       "year": 2026,
