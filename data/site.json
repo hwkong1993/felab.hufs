@@ -143,6 +143,26 @@
         }
       ],
       "reading": []
+    },
+    {
+      "name": "Minji Seo",
+      "korean": "서민지",
+      "group": "Undergraduate Researchers",
+      "role": "Undergraduate Researcher",
+      "period": "2026-12 ~ Present",
+      "photo": "images/minjiseo.jpg",
+      "interests": "AI for Finance, Machine Learning, Large Language Models (LLMs)",
+      "links": [
+        {
+          "type": "linkedin",
+          "url": "https://www.linkedin.com/in/minji-seo-04301a422"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/mminjii0"
+        }
+      ],
+      "reading": []
     }
   ],
   "research": [
